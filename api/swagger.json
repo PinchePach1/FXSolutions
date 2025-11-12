@@ -1,9 +1,9 @@
 {
   "openapi": "3.0.4",
   "info": {
-    "title": "Red Social en Node JS",
-    "description": "Red social en Node JS",
-    "version": "1.0.0",
+    "title": "FX Solutions",
+    "description": "Documentacion API REST",
+    "version": "1.2.0",
     "contact": {
       "email": "depachvi@gmail.com"
     }
